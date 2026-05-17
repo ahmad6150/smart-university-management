@@ -1,0 +1,176 @@
+/* Avatar */
+.s-avatar {
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+
+/* Grid Card */
+.sgc {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: all 0.16s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.sgc:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.sgc-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.sgc-body { display: flex; flex-direction: column; gap: 3px; }
+
+.sgc-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--fg);
+  text-decoration: none;
+  transition: color 0.15s;
+  line-height: 1.3;
+}
+.sgc-name:hover { color: var(--blue); }
+
+.sgc-roll { font-size: 11.5px; color: var(--blue); font-weight: 600; }
+.sgc-dept { font-size: 12px; color: var(--fg-3); }
+
+.sgc-metrics {
+  display: flex;
+  align-items: center;
+  background: color-mix(in srgb, var(--surface) 75%, transparent);
+  border-radius: var(--r);
+  padding: 10px 12px;
+  gap: 0;
+}
+
+.sgc-metric {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.sgc-metric-val {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--fg);
+  line-height: 1;
+}
+
+.sgc-metric-key {
+  font-size: 9.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--fg-4);
+  font-weight: 600;
+}
+
+.sgc-metric-div {
+  width: 1px;
+  height: 24px;
+  background: var(--line);
+}
+
+.sgc-bar {
+  height: 3px;
+  background: var(--ink-3);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.sgc-bar-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.6s ease;
+}
+
+.sgc-footer {
+  display: flex;
+  gap: 6px;
+  padding-top: 2px;
+}
+
+.sgc-footer .btn { flex: 1; justify-content: center; }
+
+/* Table Row */
+.str {
+  animation: fadeUp 0.3s ease both;
+  transition: background 0.15s;
+}
+
+.str:hover td { background: var(--surface); }
+
+.str td {
+  padding: 12px 14px;
+  vertical-align: middle;
+  font-size: 13px;
+  color: var(--fg-2);
+  border-bottom: 1px solid var(--line);
+  transition: background 0.15s;
+}
+
+.str-identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 200px;
+}
+
+.str-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--fg);
+  text-decoration: none;
+  transition: color 0.15s;
+  display: block;
+}
+.str-name:hover { color: var(--blue); }
+
+.str-email { font-size: 11.5px; color: var(--fg-3); }
+.str-roll { font-size: 12px; color: var(--fg-3); font-family: monospace; }
+.str-dept { font-size: 12.5px; }
+.str-sem { font-size: 12.5px; }
+
+.str-gpa { display: flex; align-items: center; gap: 7px; }
+
+.str-attend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 90px;
+  font-size: 12px;
+  color: var(--fg-2);
+}
+
+.str-attend-bar {
+  flex: 1;
+  height: 4px;
+  background: var(--ink-3);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.str-attend-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+.str-actions { display: flex; gap: 4px; justify-content: flex-end; }

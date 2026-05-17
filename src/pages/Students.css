@@ -1,0 +1,54 @@
+.students-pg { padding: 34px 0 64px; flex: 1; }
+
+.pg-hdr {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.pg-title { font-family: var(--serif); font-size: 34px; color: var(--fg); letter-spacing: -0.02em; line-height: 1; margin-bottom: 6px; }
+
+.pg-sub { font-size: 13px; color: var(--fg-3); }
+
+/* Delete modal */
+.delete-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: color-mix(in srgb, var(--rose-dim) 60%, var(--surface-2));
+  border: 1px solid rgba(208,69,106,0.25);
+  border-radius: 14px;
+}
+
+.delete-icon {
+  color: var(--rose);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.delete-msg {
+  font-size: 14px;
+  color: var(--fg);
+  line-height: 1.5;
+  margin-bottom: 4px;
+}
+
+.delete-msg strong { font-weight: 700; }
+
+.delete-warn { font-size: 12px; color: var(--fg-3); }
+
+.delete-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+@media (max-width: 600px) {
+  .students-pg { padding: 24px 0 48px; }
+  .pg-title { font-size: 26px; }
+}
